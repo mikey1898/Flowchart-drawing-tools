@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FlowGenius AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/reactflow/dist/style.min.css" rel="stylesheet" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" crossorigin="anonymous">
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+        overflow: hidden; /* Prevent body scroll, let app handle it */
+      }
+      /* Custom Scrollbar for Sidebar/Panels */
+      ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #cbd5e1;
+        border-radius: 3px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #94a3b8;
+      }
+      
+      /* --- CRITICAL STYLE OVERRIDES FOR REACT FLOW --- */
+      
+      /* Remove default border, background, and shadow from the node wrapper elements.
+         This allows our custom internal components (ResizableNode) to fully control the visual appearance
+         without an ugly bounding box around them. */
+      .react-flow__node-input, 
+      .react-flow__node-output, 
+      .react-flow__node-default,
+      .react-flow__node-group {
+        background: transparent !important;
+        border: none !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+      }
+
+      /* Also remove the default selection box shadow from the wrapper */
+      .react-flow__node.selected,
+      .react-flow__node-input.selected, 
+      .react-flow__node-output.selected, 
+      .react-flow__node-default.selected {
+        box-shadow: none !important;
+        border: none !important;
+      }
+
+      /* Ensure the base node class doesn't interfere */
+      .react-flow__node {
+        border-radius: 0 !important; 
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.1",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.1/",
+    "react/": "https://esm.sh/react@^19.2.1/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.33.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.560.0",
+    "reactflow": "https://esm.sh/reactflow@^11.11.4",
+    "dagre": "https://esm.sh/dagre@^0.8.5",
+    "html-to-image": "https://esm.sh/html-to-image@^1.11.11",
+    "jspdf": "https://esm.sh/jspdf@^2.5.1"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

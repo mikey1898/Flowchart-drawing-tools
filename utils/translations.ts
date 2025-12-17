@@ -1,0 +1,130 @@
+export const translations = {
+  en: {
+    // Sidebar
+    sidebarTitle: "FlowGenius",
+    dragText: "Drag shapes to the canvas",
+    basicShapes: "Basic",
+    extendedShapes: "Extended Shapes",
+    start: "Start",
+    end: "End",
+    process: "Process",
+    decision: "Decision",
+    database: "Database",
+    document: "Document",
+    merge: "Merge",
+    prep: "Prep",
+    connector: "Connector",
+    instructionsTitle: "Instructions",
+    instDrag: "Drag shapes onto the grid.",
+    instConnect: "Connect handles to link nodes.",
+    instEdit: "Double click Node/Line to edit.",
+    instDelete: "Use Delete key to remove.",
+    
+    // Toolbar
+    aiAssistant: "AI Assistant",
+    openProject: "Open File",
+    saveProject: "Save File",
+    export: "Export Image",
+    autoLayout: "Auto Layout",
+    fitView: "Fit View",
+    clearCanvas: "Clear Canvas",
+    confirmClear: "Are you sure you want to clear the canvas?",
+    importError: "Failed to load file. Please ensure it is a valid JSON file.",
+    enterFilename: "Enter filename:",
+
+    // Dialog
+    editNode: "Edit Node",
+    editConnection: "Edit Connection",
+    label: "Label",
+    fillColor: "Fill Color",
+    lineColor: "Line Color",
+    textColor: "Text Color",
+    fontSize: "Font Size",
+    borderWidth: "Border Width",
+    strokeWidth: "Line Thickness",
+    edgeType: "Connection Type",
+    edgeBezier: "Bezier Curve",
+    edgeStep: "Step Line (Smart)",
+    edgeStraight: "Straight Line",
+    cancel: "Cancel",
+    save: "Save",
+    confirm: "Confirm",
+    
+    // Clear Dialog
+    clearTitle: "Clear Canvas",
+    clearDesc: "This will remove all nodes and edges. This action cannot be undone.",
+
+    // AI
+    aiTitle: "AI Copilot",
+    aiDesc: "Describe a process, and I'll build the flowchart for you.",
+    aiPlaceholder: "e.g. A user registration process...",
+    generate: "Generate Flowchart",
+    thinking: "Thinking...",
+    aiError: "Failed to generate flowchart.",
+  },
+  zh: {
+    // Sidebar
+    sidebarTitle: "FlowGenius",
+    dragText: "拖拽形状到画布",
+    basicShapes: "基础形状",
+    extendedShapes: "扩展形状",
+    start: "开始",
+    end: "结束",
+    process: "过程",
+    decision: "判断",
+    database: "数据库",
+    document: "文档",
+    merge: "合并",
+    prep: "准备",
+    connector: "连接符",
+    instructionsTitle: "操作指南",
+    instDrag: "拖拽形状到网格上",
+    instConnect: "拖动节点手柄进行连线",
+    instEdit: "双击节点或连线进行编辑",
+    instDelete: "按 Delete 键删除",
+
+    // Toolbar
+    aiAssistant: "AI 助手",
+    openProject: "打开文件",
+    saveProject: "保存文件",
+    export: "导出图片",
+    autoLayout: "自动布局",
+    fitView: "适应视图",
+    clearCanvas: "清空画布",
+    confirmClear: "确定要清空画布吗？",
+    importError: "文件加载失败，请确保是有效的 JSON 文件。",
+    enterFilename: "请输入文件名：",
+
+    // Dialog
+    editNode: "编辑节点",
+    editConnection: "编辑连线",
+    label: "文本内容",
+    fillColor: "填充颜色",
+    lineColor: "线条颜色",
+    textColor: "文字颜色",
+    fontSize: "文字大小",
+    borderWidth: "边框粗细",
+    strokeWidth: "线条粗细",
+    edgeType: "连线类型",
+    edgeBezier: "贝塞尔曲线",
+    edgeStep: "智能折线",
+    edgeStraight: "直线",
+    cancel: "取消",
+    save: "保存",
+    confirm: "确定",
+
+    // Clear Dialog
+    clearTitle: "清空确认",
+    clearDesc: "此操作将清除画布上的所有内容，且无法撤销。您确定要继续吗？",
+
+    // AI
+    aiTitle: "AI 助手",
+    aiDesc: "描述一个流程，我帮你生成流程图。",
+    aiPlaceholder: "例如：用户注册流程，先校验邮箱...",
+    generate: "生成流程图",
+    thinking: "思考中...",
+    aiError: "生成失败，请重试。",
+  }
+};
+
+export type Language = 'en' | 'zh';
